@@ -1,0 +1,176 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "name": "combined_resumes",
+      "provider": "local",
+      "dataset_id": "data/external/combined_resumes.csv",
+      "revision": "v1",
+      "license": "unknown",
+      "license_status": "UNCLEAR",
+      "enabled": true,
+      "adapter": "local",
+      "schema_mapping": {
+        "text": "text",
+        "category": "category"
+      },
+      "estimated_size": 21,
+      "notes": "Clean, diverse tech resume samples. 21 samples, 6 classes. No duplicates.",
+      "quality_status": "high"
+    },
+    {
+      "name": "updated_resume_dataset",
+      "provider": "local",
+      "dataset_id": "data/external/UpdatedResumeDataSet.csv",
+      "revision": "v1",
+      "license": "unknown",
+      "license_status": "UNCLEAR",
+      "enabled": true,
+      "adapter": "local",
+      "schema_mapping": {
+        "text": "Resume",
+        "category": "Category"
+      },
+      "estimated_size": 79,
+      "notes": "962 rows, 466 tech-labeled, 79 unique after dedup. Heavy template duplication (83% dedup rate).",
+      "quality_status": "medium"
+    },
+    {
+      "name": "hf_resume_atlas",
+      "provider": "huggingface",
+      "dataset_id": "ahmedheakl/resume-atlas",
+      "revision": "main",
+      "license": "unknown",
+      "license_status": "UNKNOWN",
+      "enabled": false,
+      "adapter": "huggingface",
+      "schema_mapping": {
+        "text": "text",
+        "category": "category"
+      },
+      "estimated_size": 0,
+      "notes": "Network inaccessible - connection reset errors",
+      "quality_status": "unknown"
+    },
+    {
+      "name": "hf_azharali_screening",
+      "provider": "huggingface",
+      "dataset_id": "AzharAli05/Resume-Screening-Dataset",
+      "revision": "main",
+      "license": "unknown",
+      "license_status": "UNKNOWN",
+      "enabled": false,
+      "adapter": "huggingface",
+      "schema_mapping": {
+        "text": "Resume",
+        "category": "Role"
+      },
+      "estimated_size": 0,
+      "notes": "Network inaccessible - connection reset errors",
+      "quality_status": "unknown"
+    },
+    {
+      "name": "hf_sachin_resume",
+      "provider": "huggingface",
+      "dataset_id": "Sachinkelenjaguri/Resume_dataset",
+      "revision": "main",
+      "license": "unknown",
+      "license_status": "UNKNOWN",
+      "enabled": false,
+      "adapter": "huggingface",
+      "schema_mapping": {
+        "text": "Resume",
+        "category": "Category"
+      },
+      "estimated_size": 0,
+      "notes": "Network inaccessible - connection reset errors",
+      "quality_status": "unknown"
+    },
+    {
+      "name": "hf_gkrishnan_resume",
+      "provider": "huggingface",
+      "dataset_id": "gkrishnan/Resume_Dataset",
+      "revision": "main",
+      "license": "unknown",
+      "license_status": "UNKNOWN",
+      "enabled": false,
+      "adapter": "huggingface",
+      "schema_mapping": {
+        "text": "summarized_resume",
+        "category": "Category"
+      },
+      "estimated_size": 0,
+      "notes": "Network inaccessible - connection reset errors",
+      "quality_status": "unknown"
+    },
+    {
+      "name": "hf_brackozi_resume",
+      "provider": "huggingface",
+      "dataset_id": "brackozi/Resume",
+      "revision": "main",
+      "license": "unknown",
+      "license_status": "UNKNOWN",
+      "enabled": false,
+      "adapter": "huggingface",
+      "schema_mapping": {
+        "text": "Resume",
+        "category": "Category"
+      },
+      "estimated_size": 0,
+      "notes": "Network inaccessible - connection reset errors",
+      "quality_status": "unknown"
+    },
+    {
+      "name": "kaggle_snehaanbhawal_resume",
+      "provider": "kaggle",
+      "dataset_id": "snehaanbhawal/resume-dataset",
+      "revision": "main",
+      "license": "CC0: Public Domain",
+      "license_status": "CLEAR",
+      "enabled": false,
+      "adapter": "kaggle",
+      "estimated_size": 0,
+      "notes": "65MB dataset. Requires Kaggle authentication.",
+      "quality_status": "unknown"
+    },
+    {
+      "name": "kaggle_saugataroyarghya_resume",
+      "provider": "kaggle",
+      "dataset_id": "saugataroyarghya/resume-dataset",
+      "revision": "main",
+      "license": "CC BY-NC 4.0",
+      "license_status": "CLEAR",
+      "enabled": false,
+      "adapter": "kaggle",
+      "estimated_size": 0,
+      "notes": "3.8MB dataset. CC BY-NC 4.0 license. Requires Kaggle auth.",
+      "quality_status": "unknown"
+    },
+    {
+      "name": "kaggle_jillanisofttech_updated",
+      "provider": "kaggle",
+      "dataset_id": "jillanisofttech/updated-resume-dataset",
+      "revision": "main",
+      "license": "CC0: Public Domain",
+      "license_status": "CLEAR",
+      "enabled": false,
+      "adapter": "kaggle",
+      "estimated_size": 0,
+      "notes": "391KB dataset. CC0 license. Requires Kaggle auth.",
+      "quality_status": "unknown"
+    },
+    {
+      "name": "kaggle_haidermaseeh_resume",
+      "provider": "kaggle",
+      "dataset_id": "haidermaseeh/resume-dataset",
+      "revision": "main",
+      "license": "CC BY-NC-SA 4.0",
+      "license_status": "CLEAR",
+      "enabled": false,
+      "adapter": "kaggle",
+      "estimated_size": 0,
+      "notes": "31MB dataset. CC BY-NC-SA 4.0 license. Requires Kaggle auth.",
+      "quality_status": "unknown"
+    }
+  ]
+}

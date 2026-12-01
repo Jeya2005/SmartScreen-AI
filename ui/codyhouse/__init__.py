@@ -1,0 +1,213 @@
+# ui/codyhouse/__init__.py
+"""CodyHouse UI Components for SmartScreen AI.
+
+This package provides Streamlit-integrated components based on
+CodyHouse's free component library (103 components).
+"""
+
+from ui.codyhouse.tokens import (
+    COLOR_TOKENS,
+    SPACING_TOKENS,
+    RADIUS_TOKENS,
+    TYPOGRAPHY_TOKENS,
+    SHADOW_TOKENS,
+    TRANSITION_TOKENS,
+    Z_INDEX_TOKENS,
+    BREAKPOINT_TOKENS,
+    COMPONENT_TOKENS,
+    ALL_TOKENS,
+    generate_css_variables,
+    get_token,
+    get_semantic_colors,
+    SEMANTIC_COLORS,
+)
+
+from ui.codyhouse.base import (
+    inject_css,
+    inject_global_css,
+    render_container,
+    render_button,
+    render_icon,
+    get_base_css,
+    component_scope,
+    unique_id,
+    merge_classes,
+    format_attributes,
+)
+
+from ui.codyhouse.data_display import (
+    avatar,
+    badge,
+    chips,
+    skill_chips,
+    BadgeVariant,
+    ChipVariant,
+    ChipGroup,
+    Chip,
+    accordion,
+    simple_accordion,
+    AccordionItem,
+    AccordionVariant,
+    AccordionMode,
+    tabs,
+    simple_tabs,
+    TabItem,
+    TabsVariant,
+    TabsOrientation,
+    collapse,
+    simple_collapse,
+    CollapseVariant,
+    chips_v2,
+    simple_chips_v2,
+)
+
+from ui.codyhouse.layout import (
+    card,
+    card_container,
+    hero,
+    page_header,
+    CardVariant,
+    HeroVariant,
+    stats_card,
+    feature_card,
+)
+
+from ui.codyhouse.feedback import (
+    toast,
+    toast_success,
+    toast_error,
+    toast_warning,
+    toast_info,
+    alert,
+    alert_success,
+    alert_error,
+    alert_warning,
+    alert_info,
+    alert_neutral,
+    ToastType,
+    ToastPosition,
+    AlertVariant,
+)
+
+from ui.codyhouse.navigation import (
+    stepper,
+    simple_stepper,
+    Step,
+    StepperOrientation,
+    StepStatus,
+)
+
+from ui.codyhouse.plugins import (
+    carousel,
+    simple_carousel,
+    CarouselSlide,
+    CarouselVariant,
+    CarouselNavigation,
+)
+
+from ui.codyhouse.overlays import (
+    dialog_v2,
+    show_dialog,
+    DialogProps,
+    DialogAction,
+    DialogSize,
+    IconVariant,
+    ActionVariant,
+)
+
+__all__ = [
+    # Tokens
+    "COLOR_TOKENS",
+    "SPACING_TOKENS",
+    "RADIUS_TOKENS",
+    "TYPOGRAPHY_TOKENS",
+    "SHADOW_TOKENS",
+    "TRANSITION_TOKENS",
+    "Z_INDEX_TOKENS",
+    "BREAKPOINT_TOKENS",
+    "COMPONENT_TOKENS",
+    "ALL_TOKENS",
+    "generate_css_variables",
+    "get_token",
+    "get_semantic_colors",
+    "SEMANTIC_COLORS",
+    # Base utilities
+    "inject_css",
+    "inject_global_css",
+    "render_container",
+    "render_button",
+    "render_icon",
+    "get_base_css",
+    "component_scope",
+    "unique_id",
+    "merge_classes",
+    "format_attributes",
+    # Data Display
+    "avatar",
+    "badge",
+    "chips",
+    "skill_chips",
+    "BadgeVariant",
+    "ChipVariant",
+    "ChipGroup",
+    "Chip",
+    "accordion",
+    "simple_accordion",
+    "AccordionItem",
+    "AccordionVariant",
+    "AccordionMode",
+    "tabs",
+    "simple_tabs",
+    "TabItem",
+    "TabsVariant",
+    "TabsOrientation",
+    "collapse",
+    "simple_collapse",
+    "CollapseVariant",
+    "chips_v2",
+    "simple_chips_v2",
+    # Layout
+    "card",
+    "card_container",
+    "hero",
+    "page_header",
+    "CardVariant",
+    "HeroVariant",
+    "stats_card",
+    "feature_card",
+    # Feedback
+    "toast",
+    "toast_success",
+    "toast_error",
+    "toast_warning",
+    "toast_info",
+    "alert",
+    "alert_success",
+    "alert_error",
+    "alert_warning",
+    "alert_info",
+    "alert_neutral",
+    "ToastType",
+    "ToastPosition",
+    "AlertVariant",
+    # Navigation
+    "stepper",
+    "simple_stepper",
+    "Step",
+    "StepperOrientation",
+    "StepStatus",
+    # Plugins
+    "carousel",
+    "simple_carousel",
+    "CarouselSlide",
+    "CarouselVariant",
+    "CarouselNavigation",
+    # Overlays (v2)
+    "dialog_v2",
+    "show_dialog",
+    "DialogProps",
+    "DialogAction",
+    "DialogSize",
+    "IconVariant",
+    "ActionVariant",
+]

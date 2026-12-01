@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/config.toml
+uploads/
+logs/
+data/raw/
+data/processed/
+data/embeddings/
+models/reports/
+artifacts/
+*.joblib
+*.zip
+.env
+
+# SmartScreen AI local recruiter credentials
+/configs/local_auth.json

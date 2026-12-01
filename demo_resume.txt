@@ -1,0 +1,5 @@
+Python Developer
+Skills: Python, FastAPI, SQL, Pandas, REST APIs.
+Experience: Developed backend APIs, automated data processing,
+created unit tests, and integrated SQL databases.
+Projects: Built a document-processing API and a data analytics pipeline.

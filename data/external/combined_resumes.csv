@@ -1,0 +1,22 @@
+text,category
+"Python developer with 5 years experience in Django, Flask, FastAPI. Built REST APIs, microservices. Strong in PostgreSQL, Redis, Docker, Kubernetes. AWS certified. Machine learning experience with scikit-learn, pandas.",Data Science
+"Senior Java engineer with Spring Boot, Hibernate, Maven. 8 years building enterprise applications. Microservices architecture, Kafka, RabbitMQ. CI/CD with Jenkins, GitLab. AWS, Azure experience.",Backend Developer
+"Frontend developer specializing in React, TypeScript, Redux. 4 years building responsive SPAs. Next.js, GraphQL, Jest, Cypress. CSS-in-JS, Tailwind CSS. Experience with Node.js backend.",Web Developer
+"Data scientist with PhD in Statistics. Expert in Python, R, SQL. Machine learning: XGBoost, LightGBM, TensorFlow, PyTorch. NLP, computer vision. Deployed models with MLflow, Docker, Kubernetes. Published papers.",Data Science
+"DevOps engineer with 6 years experience. Terraform, Ansible, Kubernetes, Helm. AWS, GCP, Azure. CI/CD pipelines: Jenkins, GitHub Actions, GitLab CI. Monitoring: Prometheus, Grafana, ELK. Linux administration.",DevOps
+"Full stack developer: React, Node.js, Express, MongoDB. 3 years building web applications. REST APIs, GraphQL. PostgreSQL, Redis. Docker, Kubernetes. AWS deployment. Testing: Jest, React Testing Library.",Full Stack Developer
+"Machine learning engineer with focus on NLP. Transformers, BERT, GPT, Hugging Face. PyTorch, TensorFlow. LangChain, RAG pipelines. Vector databases: Pinecone, ChromaDB. MLOps with MLflow, Kubeflow.",Data Science
+"Backend developer: Go, Python, Java. Microservices, gRPC, REST. PostgreSQL, MongoDB, Cassandra. Kubernetes, Docker. Event-driven architecture with Kafka. Observability: OpenTelemetry, Jaeger.",Backend Developer
+"Frontend engineer: Vue.js, Nuxt.js, TypeScript. 5 years experience. State management: Pinia, Vuex. Testing: Vitest, Cypress. Performance optimization. Design systems, Storybook.",Web Developer
+"Cloud architect: AWS, Azure, GCP. 10 years designing scalable systems. Serverless: Lambda, Cloud Functions. Infrastructure as Code: Terraform, CloudFormation. Security, compliance, cost optimization.",DevOps
+"Data analyst: SQL, Python, Tableau, Power BI. 4 years business intelligence. ETL pipelines, data warehousing. Snowflake, BigQuery, Redshift. Statistical analysis, A/B testing.",Data Science
+"Software engineer: C++, Python. Embedded systems, real-time. Linux kernel, RTOS. Qt, Boost. Unit testing: Google Test. CI/CD: GitLab CI. Hardware integration.",Backend Developer
+"React Native developer: iOS, Android. 3 years mobile development. TypeScript, Redux Toolkit. Native modules, Expo. Testing: Detox. App Store deployment.",Web Developer
+"Site Reliability Engineer: Kubernetes, Prometheus, Grafana. 5 years. SLO/SLI, error budgets. Chaos engineering. Go, Python for tooling. On-call, incident response.",DevOps
+"NLP researcher: Transformers, BERT, GPT. PyTorch, TensorFlow. Fine-tuning, prompt engineering. Hugging Face, LangChain. Academic publications. Conference presentations.",Data Science
+"API developer: GraphQL, REST, gRPC. Node.js, Go, Python. Apollo, Prisma. Database design: PostgreSQL, MongoDB. Authentication: OAuth, JWT. API documentation: OpenAPI.",Backend Developer
+"UI/UX engineer: React, Figma, Storybook. Design systems, accessibility. TypeScript, CSS-in-JS. Animation: Framer Motion. Collaboration with designers.",Web Developer
+"Platform engineer: Kubernetes, Crossplane, ArgoCD. GitOps. Internal developer platforms. Go, Python. Cloud-native, CNCF landscape. Self-service infrastructure.",DevOps
+"Business Intelligence: SQL, Power BI, Tableau, Looker. Data modeling, dimensional modeling. Snowflake, BigQuery. ETL/ELT: dbt, Airflow. Stakeholder reporting.",Data Science
+"Security engineer: Application security, DevSecOps. SAST, DAST, SCA. OWASP Top 10. Kubernetes security. Compliance: SOC2, ISO27001. Threat modeling.",DevOps
+"QA engineer: Test automation, Cypress, Playwright, Selenium. API testing: Postman, RestAssured. Performance testing: k6, JMeter. CI/CD integration. BDD, Cucumber.",Backend Developer

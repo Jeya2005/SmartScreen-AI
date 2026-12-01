@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "description": "Explicit dataset-use registry. Unlisted files are UNKNOWN and must be reviewed; this file is not an upstream legal opinion.",
+  "sources": {
+    "jillanisofttech_updated-resume-dataset/UpdatedResumeDataSet.csv": {
+      "dataset": "Jillani SoftTech Updated Resume Dataset",
+      "license": "CC0 1.0 Public Domain",
+      "license_status": "CLEAR",
+      "allowed_contexts": [
+        "experiment",
+        "production"
+      ],
+      "production_use_allowed": true,
+      "evidence_url": "https://www.kaggle.com/datasets/jillanisofttech/updated-resume-dataset",
+      "evidence_note": "Existing project acquisition_baseline.py recorded CC0 1.0. Re-check the current upstream dataset card before external/commercial release.",
+      "audit_note": "License metadata recorded by prior project acquisition baseline; retain copy of source card/terms for legal review."
+    },
+    "saugataroyarghya_resume_dataset/resume_data.csv": {
+      "dataset": "Saugata Royarghya Resume Dataset",
+      "license": "CC BY-NC 4.0 (non-commercial)",
+      "license_status": "EXPERIMENT_ONLY",
+      "allowed_contexts": [
+        "noncommercial_experiment"
+      ],
+      "production_use_allowed": false,
+      "evidence_url": "https://www.kaggle.com/datasets/saugataroyarghya/resume-dataset",
+      "evidence_note": "Existing project acquisition_baseline.py recorded CC BY-NC 4.0 and flagged this source as unclear/unverified for production use.",
+      "audit_note": "Experiment-only until license scope and commercial restrictions are reviewed. Do not promote models trained with this source into commercial production."
+    },
+    "synthetic_tech_resumes.csv": {
+      "dataset": "SmartScreen AI project-generated synthetic resume data",
+      "license": "Internal synthetic data; no external license claim",
+      "license_status": "EXPERIMENT_ONLY",
+      "allowed_contexts": [
+        "internal_experiment"
+      ],
+      "production_use_allowed": false,
+      "evidence_url": null,
+      "evidence_note": "Recognized only by the reserved synthetic filename. Generator ownership and rights to any source material must be reviewed separately.",
+      "audit_note": "Synthetic-flagged records are training-only and never enter holdout/CV. This registry entry does not assert legal rights in generated text or its source materials."
+    }
+  }
+}

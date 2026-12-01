@@ -1,0 +1,105 @@
+{
+  "patch_name": "SmartScreenAI_Phase4_Phase5_Combined_Patch",
+  "patch_version": "1.0.1",
+  "taxonomy_version": "smartscreen_role_taxonomy_v2",
+  "preprocessing_version": "smartscreen_resume_clean_v1",
+  "file_count": 19,
+  "files": [
+    {
+      "path": "README_PHASE4_PHASE5.md",
+      "size_bytes": 11011,
+      "sha256": "c0814985a8078b809f6d1fa8e4217a0e2f24157da1c27645722f2d8d0b7f1fc3"
+    },
+    {
+      "path": "api/schemas.py",
+      "size_bytes": 6142,
+      "sha256": "16875dd6a34cff1ba6f47ed3762d00b440586b8ad32fdaab642a3ac3ce577b46"
+    },
+    {
+      "path": "app/services.py",
+      "size_bytes": 32190,
+      "sha256": "2b63b8bf181a08828f625642997d1f0750f5aa4c3136eeb08840980386b7cd35"
+    },
+    {
+      "path": "configs/dataset_license_registry.json",
+      "size_bytes": 2373,
+      "sha256": "0ee17158fa4f0b20c2b4f487333a0fc91ea25fd0c37079f6a16381a081b90fc8"
+    },
+    {
+      "path": "configs/legacy_taxonomy_migration_v1_to_v2.json",
+      "size_bytes": 6848,
+      "sha256": "9295f06aedee9852771a8609d5a56bb24481caad6c0a6866e0d7a6d011a0e40d"
+    },
+    {
+      "path": "data/independent_holdout/README.md",
+      "size_bytes": 1409,
+      "sha256": "1dd0b7759276a47cf3d1e167050473cfbea5816c63f645543700586e2f522278"
+    },
+    {
+      "path": "docs/ROLE_TAXONOMY_V2.md",
+      "size_bytes": 3824,
+      "sha256": "6ce02108a0f7bb41faae946ca0725608562bfc6d5deb5693fa9aefd446b5fdda"
+    },
+    {
+      "path": "frontend/src/constants/roleTaxonomy.ts",
+      "size_bytes": 1474,
+      "sha256": "e27512f22c9afb851de3fcf1a5e65f394f13d1b4fe611a9b73bf54bea1dadc7f"
+    },
+    {
+      "path": "frontend/src/types/index.ts",
+      "size_bytes": 5080,
+      "sha256": "cdec1bc586e34f587c23a3aee1efa90a5c44710c92ca5e3486a90ae79ea9a48f"
+    },
+    {
+      "path": "models/artifact_contract.py",
+      "size_bytes": 9900,
+      "sha256": "e6a04197083aad0d446bb150687f7c7eaac6843d39cc2ecda6b975f37bf3d7dd"
+    },
+    {
+      "path": "models/audit_legacy_taxonomy.py",
+      "size_bytes": 1775,
+      "sha256": "453eae018334e2939f831271fc0a867aaa64bfff6fd73066f56ac4ac30d19adc"
+    },
+    {
+      "path": "models/dataset_provenance.py",
+      "size_bytes": 4042,
+      "sha256": "20b72156a4ccda36a9e8cd9447766d110569d31089c09c9e6f2e62685111e405"
+    },
+    {
+      "path": "models/evaluation.py",
+      "size_bytes": 5003,
+      "sha256": "8d8bdb80cf951b5e00868099da78b576f153595c37c16707641233500c6e5145"
+    },
+    {
+      "path": "models/legacy_taxonomy_migration_v1_to_v2.json",
+      "size_bytes": 6848,
+      "sha256": "9295f06aedee9852771a8609d5a56bb24481caad6c0a6866e0d7a6d011a0e40d"
+    },
+    {
+      "path": "models/preprocessing.py",
+      "size_bytes": 1214,
+      "sha256": "e3d655fed2a8b0170e75126e30d713e56773440f9f505bff97c34d74de36d692"
+    },
+    {
+      "path": "models/promote_candidate.py",
+      "size_bytes": 5375,
+      "sha256": "622a5dacd348ebedb838d02f77fb445637869b7446177c5cc5354d4a665d17f1"
+    },
+    {
+      "path": "models/role_taxonomy.py",
+      "size_bytes": 16874,
+      "sha256": "9af065bacc1378e94a6f5afeff0354b84938a86c2212d610002e6ae6b637220f"
+    },
+    {
+      "path": "models/train_model.py",
+      "size_bytes": 99225,
+      "sha256": "85194691ba3704cdb0f53ceb623bbe731b8754f29ab01fcbfef1b616510041f8"
+    },
+    {
+      "path": "tests/test_phase4_phase5_contract.py",
+      "size_bytes": 14213,
+      "sha256": "f82de7c68c52dcf217eea9521def11d685cb9a83a0bb896887fe3c8bc3f3f0e1"
+    }
+  ],
+  "manifest_note": "Hashes cover every file in this patch except PATCH_MANIFEST.json itself. No user dataset or trained model artifact is included."
+}

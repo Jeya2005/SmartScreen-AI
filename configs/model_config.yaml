@@ -1,0 +1,267 @@
+# configs/model_config.yaml
+# Single source of truth for skill ontology and model/app settings.
+# Edit this file to add skills — no code changes required.
+
+app:
+  upload_folder: uploads
+  max_file_size_mb: 16
+  max_batch_files: 50
+  allowed_extensions: [pdf, docx, png, jpg, jpeg]
+  screening_history_max: 500
+  secret_key_env: SECRET_KEY          # reads from environment variable
+
+model:
+  sbert_model: all-MiniLM-L6-v2
+  sbert_dim: 384                      # embedding dimension — must match model
+  sbert_batch_size: 64
+  artifacts_dir: models/artifacts
+  embeddings_dir: data/embeddings
+  confidence_threshold: 60.0          # below this → flagged for review
+  shap_top_n: 12
+  tfidf_word_max_features: 15000
+  tfidf_char_max_features: 20000
+
+training:
+  test_size: 0.20
+  random_state: 42
+  cv_folds: 3
+  min_samples_per_class: 20
+  pseudo_label_confidence_min: 0.70   # only include high-confidence pseudo-labels
+
+skill_ontology:
+
+  PROGRAMMING:
+    - python
+    - java
+    - c++
+    - c#
+    - javascript
+    - typescript
+    - go
+    - golang
+    - ruby
+    - php
+    - swift
+    - kotlin
+    - rust
+    - scala
+    - r
+    - matlab
+    - perl
+    - bash
+    - shell script
+    - dart
+    - lua
+    - groovy
+    - objective-c
+    - assembly
+    - cobol
+    - fortran
+    - haskell
+    - elixir
+    - clojure
+
+  WEB_FRAMEWORKS:
+    - react
+    - angular
+    - vue
+    - next.js
+    - nuxt.js
+    - svelte
+    - gatsby
+    - django
+    - flask
+    - fastapi
+    - spring
+    - spring boot
+    - express.js
+    - node.js
+    - laravel
+    - rails
+    - asp.net
+    - blazor
+    - remix
+    - tailwind css
+    - bootstrap
+    - jquery
+    - redux
+    - graphql
+
+  DATABASES:
+    - sql
+    - mysql
+    - postgresql
+    - mongodb
+    - redis
+    - cassandra
+    - sqlite
+    - oracle
+    - sql server
+    - dynamodb
+    - elasticsearch
+    - neo4j
+    - firebase
+    - supabase
+    - couchdb
+    - influxdb
+    - mariadb
+    - hbase
+    - cockroachdb
+    - vector database
+    - chromadb
+    - pinecone
+    - weaviate
+    - qdrant
+    - faiss
+
+  CLOUD_DEVOPS:
+    - aws
+    - azure
+    - google cloud platform
+    - gcp
+    - heroku
+    - docker
+    - kubernetes
+    - terraform
+    - ansible
+    - jenkins
+    - github actions
+    - gitlab ci
+    - circleci
+    - travis ci
+    - linux
+    - nginx
+    - apache
+    - ci/cd
+    - devops
+    - helm
+    - prometheus
+    - grafana
+    - datadog
+    - cloudformation
+    - pulumi
+    - serverless
+    - lambda
+    - cloud functions
+    - microservices
+
+  MACHINE_LEARNING:
+    - machine learning
+    - deep learning
+    - tensorflow
+    - pytorch
+    - scikit-learn
+    - keras
+    - pandas
+    - numpy
+    - nlp
+    - natural language processing
+    - computer vision
+    - reinforcement learning
+    - hugging face
+    - transformers
+    - bert
+    - gpt
+    - llm
+    - large language model
+    - rag
+    - retrieval augmented generation
+    - langchain
+    - llamaindex
+    - openai
+    - mlflow
+    - xgboost
+    - lightgbm
+    - catboost
+    - scipy
+    - matplotlib
+    - seaborn
+    - plotly
+    - opencv
+    - yolo
+    - stable diffusion
+    - generative ai
+    - prompt engineering
+    - fine-tuning
+    - vector embeddings
+    - sentence transformers
+    - spacy
+    - nltk
+    - feature engineering
+    - model deployment
+    - onnx
+
+  DATA_ENGINEERING:
+    - spark
+    - apache spark
+    - hadoop
+    - kafka
+    - apache kafka
+    - airflow
+    - apache airflow
+    - dbt
+    - snowflake
+    - bigquery
+    - databricks
+    - etl
+    - elt
+    - data pipeline
+    - data warehouse
+    - power bi
+    - tableau
+    - looker
+    - metabase
+    - dask
+    - ray
+    - flink
+    - hive
+    - presto
+    - trino
+    - redshift
+    - azure synapse
+    - data lakehouse
+
+  TOOLS_PRACTICES:
+    - git
+    - github
+    - gitlab
+    - bitbucket
+    - jira
+    - confluence
+    - agile
+    - scrum
+    - kanban
+    - rest api
+    - websocket
+    - grpc
+    - microservices
+    - system design
+    - unit testing
+    - pytest
+    - jest
+    - test driven development
+    - tdd
+    - code review
+    - pair programming
+    - postman
+    - swagger
+    - openapi
+    - linux
+    - vim
+    - vs code
+    - jupyter
+    - technical documentation
+
+  SECURITY:
+    - oauth
+    - jwt
+    - ssl
+    - tls
+    - penetration testing
+    - vulnerability assessment
+    - siem
+    - firewalls
+    - encryption
+    - cybersecurity
+    - devsecops
+    - owasp

@@ -1,0 +1,181 @@
+{
+  "from_taxonomy_version": "1.0",
+  "to_taxonomy_version": "smartscreen_role_taxonomy_v2",
+  "legacy_classes": {
+    "AI/ML Engineer": {
+      "legacy_label": "AI/ML Engineer",
+      "target_role": "AI Engineer",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Blockchain Developer": {
+      "legacy_label": "Blockchain Developer",
+      "target_role": null,
+      "status": "UNMAPPED_ABSTAIN",
+      "reason": "No safe one-to-one v2 equivalent exists; do not force this class into a nearby role."
+    },
+    "Business Analyst": {
+      "legacy_label": "Business Analyst",
+      "target_role": null,
+      "status": "CONTEXT_REQUIRED_OR_UNSUPPORTED",
+      "reason": "This broad legacy title maps only when technical evidence is present in the resume."
+    },
+    "Cloud Engineer": {
+      "legacy_label": "Cloud Engineer",
+      "target_role": "Cloud Engineer",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Cybersecurity Engineer": {
+      "legacy_label": "Cybersecurity Engineer",
+      "target_role": null,
+      "status": "UNMAPPED_ABSTAIN",
+      "reason": "No safe one-to-one v2 equivalent exists; do not force this class into a nearby role."
+    },
+    "Data Analyst": {
+      "legacy_label": "Data Analyst",
+      "target_role": "Data Analyst",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Data Architect": {
+      "legacy_label": "Data Architect",
+      "target_role": null,
+      "status": "UNMAPPED_ABSTAIN",
+      "reason": "No safe one-to-one v2 equivalent exists; do not force this class into a nearby role."
+    },
+    "Data Engineer": {
+      "legacy_label": "Data Engineer",
+      "target_role": "Data Engineer",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Data Scientist": {
+      "legacy_label": "Data Scientist",
+      "target_role": "Data Scientist",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Database Engineer": {
+      "legacy_label": "Database Engineer",
+      "target_role": null,
+      "status": "UNMAPPED_ABSTAIN",
+      "reason": "No safe one-to-one v2 equivalent exists; do not force this class into a nearby role."
+    },
+    "DevOps Engineer": {
+      "legacy_label": "DevOps Engineer",
+      "target_role": "DevOps Engineer",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "ERP/CRM Developer": {
+      "legacy_label": "ERP/CRM Developer",
+      "target_role": null,
+      "status": "UNMAPPED_ABSTAIN",
+      "reason": "No safe one-to-one v2 equivalent exists; do not force this class into a nearby role."
+    },
+    "Embedded Engineer": {
+      "legacy_label": "Embedded Engineer",
+      "target_role": "Embedded Systems Engineer",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Engineering Manager": {
+      "legacy_label": "Engineering Manager",
+      "target_role": null,
+      "status": "UNMAPPED_ABSTAIN",
+      "reason": "No safe one-to-one v2 equivalent exists; do not force this class into a nearby role."
+    },
+    "Game Developer": {
+      "legacy_label": "Game Developer",
+      "target_role": "Game Developer",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Mobile Developer": {
+      "legacy_label": "Mobile Developer",
+      "target_role": "Mobile App Developer",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Network Engineer": {
+      "legacy_label": "Network Engineer",
+      "target_role": "Network Engineer",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Product Manager": {
+      "legacy_label": "Product Manager",
+      "target_role": null,
+      "status": "UNMAPPED_ABSTAIN",
+      "reason": "No safe one-to-one v2 equivalent exists; do not force this class into a nearby role."
+    },
+    "Project Manager": {
+      "legacy_label": "Project Manager",
+      "target_role": null,
+      "status": "CONTEXT_REQUIRED_OR_UNSUPPORTED",
+      "reason": "This broad legacy title maps only when technical evidence is present in the resume."
+    },
+    "QA/Automation Engineer": {
+      "legacy_label": "QA/Automation Engineer",
+      "target_role": "Automation Testing Engineer",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Robotics Engineer": {
+      "legacy_label": "Robotics Engineer",
+      "target_role": "Robotics Engineer",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Sales Engineer": {
+      "legacy_label": "Sales Engineer",
+      "target_role": null,
+      "status": "UNMAPPED_ABSTAIN",
+      "reason": "No safe one-to-one v2 equivalent exists; do not force this class into a nearby role."
+    },
+    "Software Architect": {
+      "legacy_label": "Software Architect",
+      "target_role": null,
+      "status": "UNMAPPED_ABSTAIN",
+      "reason": "No safe one-to-one v2 equivalent exists; do not force this class into a nearby role."
+    },
+    "Software Engineer - Backend": {
+      "legacy_label": "Software Engineer - Backend",
+      "target_role": "Software Engineer - Backend",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Software Engineer - Frontend": {
+      "legacy_label": "Software Engineer - Frontend",
+      "target_role": "Software Engineer - Frontend",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Software Engineer - Full Stack": {
+      "legacy_label": "Software Engineer - Full Stack",
+      "target_role": "Software Engineer - Full Stack",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "System Administrator": {
+      "legacy_label": "System Administrator",
+      "target_role": "Systems Administrator",
+      "status": "MAPPED_EXPLICIT_ALIAS",
+      "reason": "Explicit canonical title alias."
+    },
+    "Technical Writer": {
+      "legacy_label": "Technical Writer",
+      "target_role": null,
+      "status": "UNMAPPED_ABSTAIN",
+      "reason": "No safe one-to-one v2 equivalent exists; do not force this class into a nearby role."
+    },
+    "UI/UX Designer": {
+      "legacy_label": "UI/UX Designer",
+      "target_role": null,
+      "status": "UNMAPPED_ABSTAIN",
+      "reason": "No safe one-to-one v2 equivalent exists; do not force this class into a nearby role."
+    }
+  },
+  "policy": "No nearest-class guessing. Contextual labels require resume evidence; other unmapped legacy classes abstain."
+}

@@ -1,0 +1,67 @@
+# .dockerignore
+# Exclude files not needed in Docker build
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+
+# Data files (large)
+data/raw/
+data/processed/
+data/labeled/
+data/embeddings/
+data/external/*.csv
+!data/external/combined_resumes.csv
+
+# Model artifacts (will be mounted as volume)
+models/artifacts/
+models/reports/
+
+# Logs
+logs/
+*.log
+
+# Uploads
+uploads/
+
+# Streamlit config
+.streamlit/
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# Tests
+tests/
+
+# Notebooks
+notebooks/
+
+# Temporary files
+*.tmp
+*.temp
+tempCodeRunnerFile.py
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+PROFILE
+Developed backend services and REST APIs using Python.
+Designed relational database schemas and wrote SQL queries.
+Built automated data-processing workflows using Pandas.
+Created unit tests and integrated external APIs.
+Worked on debugging, API validation, and backend performance.

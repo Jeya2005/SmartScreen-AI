@@ -1,0 +1,1 @@
+"""Core cross-cutting data structures for SmartScreen AI (OKF schema, builders)."""
